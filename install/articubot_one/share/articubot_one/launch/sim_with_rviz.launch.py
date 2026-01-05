@@ -1,0 +1,1 @@
+/home/fadlan/gmrt_dev/src/articubot_one/launch/sim_with_rviz.launch.py
